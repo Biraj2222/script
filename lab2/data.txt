@@ -1,0 +1,2 @@
+Hello, this is a PHP file handling program.
+We are learning PHP.
